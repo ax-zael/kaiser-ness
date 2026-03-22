@@ -1,0 +1,120 @@
+/* GENERAL */
+body {
+  margin: 0;
+  font-family: Arial;
+  overflow: hidden;
+  color: white;
+}
+
+/* SCREENS */
+.screen {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.hidden {
+  display: none;
+}
+
+/* MENU */
+.title {
+  font-size: 42px;
+  margin-bottom: 20px;
+}
+
+button {
+  padding: 12px 20px;
+  margin: 6px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+}
+
+/* BACKGROUND */
+#background {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  z-index: -2;
+}
+
+/* CHARACTERS */
+.char {
+  position: absolute;
+  bottom: 0;
+  height: 75%;
+  transition: all 0.4s ease;
+  z-index: 1; /* 👈 behind dialogue */
+}
+
+/* LEFT / RIGHT */
+#leftChar {
+  left: 5%;
+}
+
+#rightChar {
+  right: 5%;
+}
+
+/* ACTIVE */
+.active {
+  transform: scale(1.1) translateY(-10px);
+  filter: brightness(1.2);
+  z-index: 5;
+}
+
+/* INACTIVE */
+.inactive {
+  transform: scale(0.95);
+  filter: brightness(0.4);
+  z-index: 1;
+}
+
+/* DIALOGUE (FIXED) */
+#dialogueBox {
+  position: absolute;
+  bottom: 20px;
+  left: 10%;
+  width: 80%;
+  background: rgba(0, 0, 0, 0.8);
+  padding: 18px;
+  border-radius: 16px;
+
+  z-index: 10; /* ✅ ALWAYS ON TOP */
+}
+
+/* TEXT */
+#name {
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+#text {
+  font-size: 16px;
+}
+
+/* CHOICES */
+#choices button {
+  display: block;
+  width: 100%;
+  margin-top: 6px;
+}
+
+#diary {
+  background: #f5e6ff;
+  color: black;
+}
+
+#diaryText {
+  width: 80%;
+  height: 60%;
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 10px;
+  border: none;
+}

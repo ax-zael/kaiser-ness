@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Kaiser and Ness</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- MAIN MENU -->
+<div id="menu" class="screen">
+  <h1 class="title">Rival Hearts</h1>
+
+  <button onclick="startGame()">New Game</button>
+  <button onclick="alert('No save system yet 😅')">Continue</button>
+  <button onclick="alert('Settings soon')">Settings</button>
+  <button onclick="openDiary()">Diary</button>
+</div>
+
+<!-- GAME SCREEN -->
+<div id="game" class="screen hidden">
+
+  <!-- 🌙 Background -->
+  <div id="background"></div>
+
+  <!-- 🎭 Characters -->
+  <img id="leftChar" class="char">
+  <img id="rightChar" class="char">
+
+  <!-- 💬 Dialogue -->
+  <div id="dialogueBox">
+    <div id="name"></div>
+    <div id="text"></div>
+
+    <div id="choices"></div>
+    <button id="nextBtn" onclick="nextScene()">Next</button>
+  </div>
+
+</div>
+
+<!-- ✔️ THIS IS THE IMPORTANT FIX -->
+<script src="script.js"></script>
+
+</body>
+</html>
